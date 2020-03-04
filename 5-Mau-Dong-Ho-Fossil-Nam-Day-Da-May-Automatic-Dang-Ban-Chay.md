@@ -43,7 +43,7 @@ _**Phiên Bản Fossil ME3105 (Giá Khoảng 6.800.000 VNĐ)**_
 
 ➞ Về kính Mineral Crystal thì người dùng dễ dàng tiến hành đánh bóng mặt kính nếu trong quá trình sử dụng bị trầy, kể cả vết trầy sâu. Hiện nay, Hải Triều đang tiếp nhận đánh bóng cho những sản phẩm mình bán ra.
 
-➤➤➤ Tham khảo một số mẫu đồng hồ Fossil dây da và kim loại nhé: 
+➤➤➤ Tham khảo một số mẫu đồng hồ Fossil dây da và kim loại nhé: https://imageevent.com/donghohaitrieu/donghofossilnam
 
 ➞ Về dây da chính hãng thì bạn vẫn dễ dàng thay mới bởi đặc tính của da là dễ xuống cấp sau thời gian dài. Chi phí cho việc thay dây da đồng hồ Fossil chỉ từ 350.000 VNĐ, được thực hiện trực tiếp tại Hải Triều.
 
